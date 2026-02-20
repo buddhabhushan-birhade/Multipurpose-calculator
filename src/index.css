@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+    --primary: #6366f1;
+    --primary-hover: #4f46e5;
+    --bg-light: #f8fafc;
+    --text-light: #1e293b;
+    --card-light: #ffffff;
+    --shadow-light: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+
+    --bg-dark: #0f172a;
+    --text-dark: #f8fafc;
+    --card-dark: #1e293b;
+    --shadow-dark: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+
+    --transition: all 0.3s ease;
+}
+
+body {
+    @apply transition-colors duration-300;
+}
+
+body.light {
+    @apply bg-slate-50 text-slate-900;
+}
+
+body.dark {
+    @apply bg-slate-950 text-slate-50;
+}
+
+.glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+}
+
+input,
+select {
+    @apply p-3 rounded-xl border border-slate-200 outline-none transition-all;
+}
+
+.dark input,
+.dark select {
+    @apply bg-slate-800 text-white border-slate-700;
+}
+
+input:focus,
+select:focus {
+    @apply border-indigo-500 ring-2 ring-indigo-500/20;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-slate-200 dark:bg-slate-700 rounded-full;
+}
